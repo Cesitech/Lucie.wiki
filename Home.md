@@ -1,6 +1,6 @@
 Bienvenue sur le Wiki Lucie! 
 
-## Organisation en sections : 
-* Informatique
-* Mécanique
-* Electronique
+## Parcourir par section : 
+* [[Informatique]]
+* [[Mécanique]]
+* [[Electronique]]
