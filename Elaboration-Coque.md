@@ -1,0 +1,1 @@
+Pas encore assez de détails sur la fabrication de la coque au niveau des développeurs. 
