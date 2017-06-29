@@ -1,5 +1,5 @@
-Lucie. 
-***
+Navigation : 
+
 * [[Informatique]]
     * [[Système d'exploitation|Système d'exploitation]] 🖥 
     * [[Reconnaissance vocale]] 🎙
@@ -7,4 +7,8 @@ Lucie.
     * [[SLAM]] 🗺
     * [[Paquets]] 📦
 * [[Mécanique]]
+
+    * [[Matériaux]] 🔨
+    * [[Elaboration Coque]] 🐔
+
 * [[Electronique]]
