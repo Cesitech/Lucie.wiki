@@ -1,4 +1,4 @@
 Lucie. 
 ***
 * [Informatique](informatique)
-    * [Operating System](os)
+    * [Operating System](Operating System)
