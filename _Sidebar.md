@@ -1,15 +1,15 @@
 Navigation : 
 
 * [[Informatique]]
-    * [[Système d'exploitation|Système d'exploitation]] 🖥 
-    * [[Reconnaissance vocale]] 🎙
-    * [[Emplacements]] 💾
-    * [[SLAM]] 🗺
-    * [[Paquets]] 📦
+    * [[Système d'exploitation|Système d'exploitation]] 
+    * [[Reconnaissance vocale]]
+    * [[Emplacements]] 
+    * [[SLAM]] 
+    * [[Paquets]] 
 * [[Mécanique]]
 
-    * [[Matériaux]] 🔨
-    * [[Elaboration Coque]] 🐔
+    * [[Matériaux]] 
+    * [[Elaboration Coque]]
 
 * [[Electronique]]
-    * [[LEDs]] 💡
+    * [[LEDs]] 
