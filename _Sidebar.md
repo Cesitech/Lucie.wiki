@@ -1,4 +1,10 @@
 Lucie. 
 ***
-* [Informatique](informatique)
-    * [[Système d'exploitation|Système d'exploitation]]
+* [[Informatique]]
+    * [[Système d'exploitation|Système d'exploitation]] 🖥 
+    * [[Reconnaissance vocale]] 🎙
+    * [[Emplacements]] 💾
+    * [[SLAM]] 🗺
+    * [[Paquets]] 📦
+* [[Mécanique]]
+* [[Electronique]]
