@@ -4,5 +4,4 @@ Sous sections pour cette catégorie :
 - [[Reconnaissance vocale]]  🎙
 - [[Emplacements]]  💾 
 - [[SLAM]]  🗺  
-- [[Paquets ROS]]  📦 
-- [[Paquets Ubuntu]]  📦 
+- [[Paquets]]  📦 
