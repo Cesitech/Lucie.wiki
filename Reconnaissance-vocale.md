@@ -2,7 +2,7 @@
 
 **Framework** : CMU Sphinx
 
-Modules de décodage :   
+**Modules de décodage :   **
 - Keyword Searcher
 - Statistical
 - Grammatical
