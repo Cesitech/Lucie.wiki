@@ -13,4 +13,4 @@ Navigation :
 
 * [[Electronique]]
     * [[LEDs]] 
-    * [[Amplificateur]] 🔈
+    * [[Amplificateur]]
